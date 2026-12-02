@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+
+# Logs and local config
+*.log
+.env
+.env.*
+
+# Archives and temp files
+*.zip
+*.tmp

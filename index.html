@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Odds – Dice roller, coin flip and random wheel spinner</title>
+  <meta name="description" content="Roll dice, flip a coin, or spin a wheel of your own choices. Free, fast and fair. No sign-up, nothing to install, works on any device.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://theshadowninjagmd.github.io/odds/">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Odds">
+  <meta property="og:title" content="Odds – Dice roller, coin flip and random wheel spinner">
+  <meta property="og:description" content="Roll dice, flip a coin, or spin a wheel of your own choices. Free, fast and fair.">
+  <meta property="og:url" content="https://theshadowninjagmd.github.io/odds/">
+  <meta property="og:image" content="https://theshadowninjagmd.github.io/odds/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Odds: dice, coin and wheel tools">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Odds – Dice roller, coin flip and random wheel spinner">
+  <meta name="twitter:description" content="Roll dice, flip a coin, or spin a wheel of your own choices. Free, fast and fair.">
+  <meta name="twitter:image" content="https://theshadowninjagmd.github.io/odds/og-image.png">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Odds",
+        "url": "https://theshadowninjagmd.github.io/odds/",
+        "description": "Free online dice roller, coin flip and custom random wheel spinner."
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Odds",
+        "url": "https://theshadowninjagmd.github.io/odds/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "featureList": [
+          "Dice roller with d4, d6, d8, d10, d12 and d20",
+          "Coin flip with running tally",
+          "Custom wheel spinner with your own text"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the dice roller truly random?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every roll, flip and spin uses your browser's cryptographic random number generator, with a method that removes modulo bias so each outcome is equally likely."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I put my own text on the wheel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Type a choice and press Add. You can add up to 24 entries, remove any of them, and your list is saved on your device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is a coin flip really 50/50?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Heads and tails are equally likely on every flip, and previous flips have no effect on the next one. Short streaks are normal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this site store my data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Everything runs in your browser. The only thing saved is your wheel list, kept locally on your device."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Odds, back to top">
+        <svg class="brand-mark" viewBox="0 0 64 64" width="22" height="22" aria-hidden="true">
+          <rect width="64" height="64" rx="15" fill="currentColor"/>
+          <circle cx="20" cy="20" r="5.5" fill="var(--bg)"/>
+          <circle cx="32" cy="32" r="5.5" fill="var(--bg)"/>
+          <circle cx="44" cy="44" r="5.5" fill="var(--bg)"/>
+        </svg>
+        Odds
+      </a>
+      <nav aria-label="Tools">
+        <a href="#dice">Dice</a>
+        <a href="#coin">Coin</a>
+        <a href="#wheel">Wheel</a>
+        <a href="#settings">Settings</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/TheShadowNinjaGMD/odds" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <h1>Leave it to chance.</h1>
+      <p class="lede">Roll dice, flip a coin, or spin a wheel of your own choices. Every result is fair, and nothing leaves your device.</p>
+      <p class="hero-actions">
+        <a class="btn btn-primary" href="#dice">Roll dice</a>
+        <a class="btn btn-quiet" href="#wheel">Spin a wheel</a>
+      </p>
+    </section>
+
+    <!-- DICE -->
+    <section class="tool" id="dice" aria-labelledby="dice-title">
+      <div class="tool-head">
+        <h2 id="dice-title">Dice roller</h2>
+        <p>Choose a die and how many to roll. Results add up automatically.</p>
+      </div>
+
+      <div class="panel">
+        <div class="controls">
+          <fieldset class="segmented" aria-label="Number of sides">
+            <legend class="sr-only">Number of sides</legend>
+            <label><input type="radio" name="sides" value="4"><span>d4</span></label>
+            <label><input type="radio" name="sides" value="6" checked><span>d6</span></label>
+            <label><input type="radio" name="sides" value="8"><span>d8</span></label>
+            <label><input type="radio" name="sides" value="10"><span>d10</span></label>
+            <label><input type="radio" name="sides" value="12"><span>d12</span></label>
+            <label><input type="radio" name="sides" value="20"><span>d20</span></label>
+          </fieldset>
+
+          <div class="stepper" role="group" aria-label="Number of dice">
+            <button type="button" id="dice-minus" aria-label="Fewer dice">−</button>
+            <output id="dice-count" aria-live="polite">2 dice</output>
+            <button type="button" id="dice-plus" aria-label="More dice">+</button>
+          </div>
+        </div>
+
+        <div class="dice-stage" id="dice-stage" aria-live="polite" aria-atomic="true"></div>
+        <p class="result-line"><span id="dice-total-label">Press Roll to start.</span></p>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="dice-roll">Roll</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- COIN -->
+    <section class="tool alt" id="coin" aria-labelledby="coin-title">
+      <div class="tool-head">
+        <h2 id="coin-title">Coin flip</h2>
+        <p>Heads or tails, each exactly as likely as the other.</p>
+      </div>
+
+      <div class="panel">
+        <div class="coin-stage">
+          <div class="coin" id="coin-el" aria-hidden="true">
+            <div class="coin-face coin-heads">Heads</div>
+            <div class="coin-face coin-tails">Tails</div>
+          </div>
+        </div>
+        <p class="result-line" id="coin-result" aria-live="polite">Press Flip to start.</p>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="coin-flip">Flip</button>
+          <button type="button" class="btn btn-quiet" id="coin-reset">Reset tally</button>
+        </div>
+
+        <dl class="tally">
+          <div><dt>Heads</dt><dd id="tally-heads">0</dd></div>
+          <div><dt>Tails</dt><dd id="tally-tails">0</dd></div>
+          <div><dt>Flips</dt><dd id="tally-total">0</dd></div>
+        </dl>
+        <p class="recent" id="coin-recent" aria-label="Recent flips"></p>
+      </div>
+    </section>
+
+    <!-- WHEEL -->
+    <section class="tool" id="wheel" aria-labelledby="wheel-title">
+      <div class="tool-head">
+        <h2 id="wheel-title">Wheel spinner</h2>
+        <p>Type your own choices, then spin. Your list is saved on this device.</p>
+      </div>
+
+      <div class="panel wheel-panel">
+        <div class="wheel-col">
+          <div class="wheel-wrap">
+            <div class="pointer" aria-hidden="true"></div>
+            <canvas id="wheel-canvas" width="480" height="480" role="img" aria-label="Spinning wheel with your choices"></canvas>
+          </div>
+          <p class="result-line wheel-result" id="wheel-result" aria-live="polite">Add choices, then spin.</p>
+          <div class="actions">
+            <button type="button" class="btn btn-primary" id="wheel-spin">Spin</button>
+          </div>
+        </div>
+
+        <div class="list-col">
+          <form id="wheel-form" class="add-form" autocomplete="off">
+            <label class="sr-only" for="wheel-input">New choice</label>
+            <input id="wheel-input" type="text" maxlength="40" placeholder="Add a choice" enterkeyhint="done">
+            <button type="submit" class="btn btn-secondary">Add</button>
+          </form>
+
+          <ul class="entries" id="wheel-entries" aria-label="Wheel choices"></ul>
+
+          <label class="switch-row compact" for="wheel-remove">
+            <span class="switch-title">Remove the winner after each spin</span>
+            <input class="switch" type="checkbox" role="switch" id="wheel-remove">
+          </label>
+
+          <div class="actions left">
+            <button type="button" class="btn btn-quiet" id="wheel-reset">Reset list</button>
+            <button type="button" class="btn btn-quiet" id="wheel-clear">Clear all</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SETTINGS -->
+    <section class="tool alt" id="settings" aria-labelledby="settings-title">
+      <div class="tool-head">
+        <h2 id="settings-title">Settings</h2>
+        <p>Choose how Odds tells you the result. Your choices are saved on this device.</p>
+      </div>
+      <div class="panel settings-panel">
+        <label class="switch-row" for="pref-sound">
+          <span class="switch-text">
+            <span class="switch-title">Sound</span>
+            <span class="switch-desc">Dice clatter, coin ping, wheel ticks and a chime.</span>
+          </span>
+          <input class="switch" type="checkbox" role="switch" id="pref-sound">
+        </label>
+        <label class="switch-row" for="pref-toast">
+          <span class="switch-text">
+            <span class="switch-title">Notifications</span>
+            <span class="switch-desc">A short message at the bottom of the screen.</span>
+          </span>
+          <input class="switch" type="checkbox" role="switch" id="pref-toast">
+        </label>
+        <label class="switch-row" for="pref-popup">
+          <span class="switch-text">
+            <span class="switch-title">Result popup</span>
+            <span class="switch-desc">A large window with the result and a button to go again.</span>
+          </span>
+          <input class="switch" type="checkbox" role="switch" id="pref-popup">
+        </label>
+        <label class="switch-row" for="pref-confetti">
+          <span class="switch-text">
+            <span class="switch-title">Confetti</span>
+            <span class="switch-desc">Celebrate every result. Off when your device asks for reduced motion.</span>
+          </span>
+          <input class="switch" type="checkbox" role="switch" id="pref-confetti">
+        </label>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions</h2>
+      <details>
+        <summary>Is the dice roller truly random?</summary>
+        <p>Yes. Every roll, flip and spin uses your browser’s cryptographic random number generator, with a method that removes modulo bias so each outcome is equally likely.</p>
+      </details>
+      <details>
+        <summary>Can I put my own text on the wheel?</summary>
+        <p>Yes. Type a choice and press Add. You can add up to 24 entries and remove any of them. Your list is saved on your device.</p>
+      </details>
+      <details>
+        <summary>Is a coin flip really 50/50?</summary>
+        <p>Yes. Heads and tails are equally likely on every flip, and earlier flips have no effect on the next one. Short streaks are normal.</p>
+      </details>
+      <details>
+        <summary>Does this site store my data?</summary>
+        <p>No. Everything runs in your browser. The only thing saved is your wheel list, kept locally on your device.</p>
+      </details>
+    </section>
+
+    <noscript>
+      <p class="noscript">Odds needs JavaScript to roll, flip and spin. Please turn it on and reload.</p>
+    </noscript>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-links">
+      <a href="https://github.com/TheShadowNinjaGMD/odds" rel="noopener">View on GitHub</a>
+      <a href="https://github.com/TheShadowNinjaGMD?tab=repositories" rel="noopener">Check out my other projects</a>
+    </p>
+    <p>Odds is free to use. Results are generated in your browser and are never sent anywhere. Interface sounds from <a class="credit" href="https://snd.dev" rel="noopener">Snd</a>.</p>
+  </footer>
+
+  <div class="toasts" id="toasts" aria-hidden="true"></div>
+
+  <dialog class="rd" id="result-dialog" aria-labelledby="rd-main">
+    <div class="rd-card">
+      <p class="rd-lead" id="rd-lead"></p>
+      <p class="rd-main" id="rd-main"></p>
+      <p class="rd-sub" id="rd-sub"></p>
+      <div class="rd-actions">
+        <button type="button" class="btn btn-primary" id="rd-again"></button>
+        <button type="button" class="btn btn-quiet" id="rd-done" autofocus>Done</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
