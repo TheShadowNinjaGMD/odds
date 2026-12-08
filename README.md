@@ -1,5 +1,12 @@
 # Odds
 
+<!-- badges:begin -->
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Top language](https://img.shields.io/github/languages/top/TheShadowNinjaGMD/odds)
+[![Stars](https://img.shields.io/github/stars/TheShadowNinjaGMD/odds?style=flat)](https://github.com/TheShadowNinjaGMD/odds/stargazers)
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://theshadowninjagmd.github.io/odds/)
+<!-- badges:end -->
+
 A small, fast collection of probability tools: a **dice roller**, a **coin flipper** and a **wheel spinner** with your own text. Minimal Apple-style design, no tracking, no sign-up.
 
 **Live site:** https://TheShadowNinjaGMD.github.io/odds/
@@ -99,3 +106,16 @@ The Snd sound kit is not part of this repository. It is loaded from a CDN and ha
 
 - UI sounds: [Snd](https://snd.dev), a free sound library for the web
 - Typeface: your system's own font (SF Pro on Apple devices)
+
+<!-- more-projects:begin -->
+## Check Out My Other Projects
+
+| Project | Type |
+|---|---|
+| [SwiftNote](https://github.com/TheShadowNinjaGMD/SwiftNote) | macOS app |
+| [Timely.app](https://github.com/TheShadowNinjaGMD/Timely.app) | Web app |
+| [cobra-chess](https://github.com/TheShadowNinjaGMD/cobra-chess) | Chess tool |
+| [Focus-Shade](https://github.com/TheShadowNinjaGMD/Focus-Shade) | macOS app |
+| [remindersmenubar](https://github.com/TheShadowNinjaGMD/remindersmenubar) | macOS app |
+| [All projects](https://theshadowninjagmd.github.io/) | Portfolio |
+<!-- more-projects:end -->
