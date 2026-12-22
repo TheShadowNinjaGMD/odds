@@ -1,0 +1,11 @@
+# Odds
+
+> Dice roller, coin flip and wheel spinner
+
+Odds is a free, open-source web app that runs in the browser by TheShadowNinjaGMD.
+
+## Links
+
+- [Source code](https://github.com/TheShadowNinjaGMD/odds): the repository, including the README and licence
+- [Live version](https://theshadowninjagmd.github.io/odds/): runs in the browser, no install
+- [More projects by TheShadowNinjaGMD](https://theshadowninjagmd.github.io/): portfolio of apps, games and tools
